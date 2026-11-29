@@ -4,7 +4,7 @@ import {PC_TENANT} from '@/lib/pc-tenant';
 import {CompanyProfileProvider} from './company-profile';
 
 const siteUrl = process.env.NEXT_PUBLIC_PC_APP_URL || (PC_TENANT.id==='htl'?'https://production-control-sable.vercel.app':`https://${PC_TENANT.id}.inventory-control.nixinx.app`);
-const title = `${PC_TENANT.name} | Production Control`;
+const title = `${PC_TENANT.name} | NIXINX Supply`;
 const description = 'Conteo de inventario y control de producción';
 const brandVersion = 'bt-20261015';
 
@@ -12,21 +12,21 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
-  applicationName: `${PC_TENANT.name} Production Control`,
+  applicationName: `${PC_TENANT.name} NIXINX Supply`,
   robots: { index: false, follow: false },
   appleWebApp: {
     capable: true,
-    title: PC_TENANT.id==='htl'?'HT Production':'Production Control',
+    title: PC_TENANT.id==='htl'?'Supply':'NIXINX Supply',
     statusBarStyle: 'default',
   },
   icons: {
     icon: [
-      { url: `/favicon.ico?v=${brandVersion}`, sizes: 'any', type: 'image/x-icon' },
-      { url: `/bt-production-icon-192.png?v=${brandVersion}`, sizes: '192x192', type: 'image/png' },
-      { url: `/bt-production-icon-512.png?v=${brandVersion}`, sizes: '512x512', type: 'image/png' },
+      { url: `/nixinx-supply.svg?v=2.1`, sizes: 'any', type: 'image/svg+xml' },
+      { url: `/brand-icon?size=192&v=2.1`, sizes: '192x192', type: 'image/png' },
+      { url: `/brand-icon?size=512&v=2.1`, sizes: '512x512', type: 'image/png' },
     ],
-    shortcut: `/favicon.ico?v=${brandVersion}`,
-    apple: [{ url: `/bt-production-apple-icon.png?v=${brandVersion}`, sizes: '180x180', type: 'image/png' }],
+    shortcut: `/nixinx-supply.svg?v=2.1`,
+    apple: [{ url: `/brand-icon?size=180&v=2.1`, sizes: '180x180', type: 'image/png' }],
   },
   openGraph: {
     type: 'website',
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#17365b',
+  themeColor: '#E7F5EF',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
