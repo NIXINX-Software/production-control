@@ -274,3 +274,6 @@
 .ops .ops-supplier-options input[type="checkbox"]{width:18px;height:18px;min-width:18px;flex:none;margin:0}
 .ops .ops-supplier-options span{overflow-wrap:anywhere}
 @media(min-width:700px){.ops-supplier-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Soft Titanium: non-semantic workspace chrome. */
+.ops{color:#282F36;background:#E9ECEF}.ops .ops-card{background:#FFF;border-color:#C9D0D6;box-shadow:0 4px 15px #282F3609}.ops .ops-tabs{background:#D5DADF;border-radius:8px;padding:4px}.ops .ops-tabs button{color:#414850}.ops .ops-tabs button.active{background:#FFF;color:#282F36;border-color:#087E65}.ops .ops-order-table th{background:#D5DADF;color:#282F36;border-color:#C9D0D6}.ops .ops-order-table tbody tr:nth-child(even){background:#F5F7F8}

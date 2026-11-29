@@ -35,3 +35,5 @@
 .pc-consulta .pc-export-buttons button{min-height:43px;padding:10px 16px}
 .pc-consulta .pc-export-note{color:#637c8b;font-size:12px;line-height:1.5}
 @media(max-width:560px){.pc-consulta .pc-export-buttons button{width:100%}}
+
+.pc-consulta-head h1{color:#282F36}.pc-consulta-head a{color:#414850}.pc-consulta .pc-chart-modes{background:#D5DADF}.pc-consulta .pc-chart-modes button{color:#414850}.pc-consulta .pc-chart-modes button.active{color:#282F36}.pc-consulta .pc-chart-stats>div{background:#F5F7F8;border-color:#C9D0D6}.pc-consulta .pc-chart-stats strong{color:#282F36}

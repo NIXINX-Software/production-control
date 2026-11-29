@@ -28,3 +28,5 @@
 .pc-users-notice{background:#e9f6ee;color:#15563d}
 .pc-users-error{background:#fff0ec;color:#8e3228}
 @media(max-width:760px){.pc-users-page{padding:18px 12px 45px}.pc-users-header{flex-direction:column}.pc-users-create{grid-template-columns:1fr}.pc-users-link-row{flex-direction:column;align-items:stretch}.pc-users-toolbar{align-items:flex-start}}
+
+.pc-users-page{color:#282F36}.pc-users-nav a{color:#414850}.pc-users-panel{border-color:#C9D0D6;box-shadow:0 4px 15px #282F3609}.pc-users-table th{background:#D5DADF;color:#282F36}
