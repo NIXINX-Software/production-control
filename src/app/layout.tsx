@@ -21,12 +21,12 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: `/favicon.ico?v=${brandVersion}`, sizes: 'any', type: 'image/x-icon' },
-      { url: `/bt-production-icon-192.png?v=${brandVersion}`, sizes: '192x192', type: 'image/png' },
-      { url: `/bt-production-icon-512.png?v=${brandVersion}`, sizes: '512x512', type: 'image/png' },
+      { url: `/nixinx-production.svg?v=2.1`, sizes: 'any', type: 'image/svg+xml' },
+      { url: `/brand-icon?size=192&v=2.1`, sizes: '192x192', type: 'image/png' },
+      { url: `/brand-icon?size=512&v=2.1`, sizes: '512x512', type: 'image/png' },
     ],
-    shortcut: `/favicon.ico?v=${brandVersion}`,
-    apple: [{ url: `/bt-production-apple-icon.png?v=${brandVersion}`, sizes: '180x180', type: 'image/png' }],
+    shortcut: `/nixinx-production.svg?v=2.1`,
+    apple: [{ url: `/brand-icon?size=180&v=2.1`, sizes: '180x180', type: 'image/png' }],
   },
   openGraph: {
     type: 'website',
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#17365b',
+  themeColor: '#E7F5EF',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
